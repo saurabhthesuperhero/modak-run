@@ -1,3 +1,3 @@
-# Ganesha Running Game: Modak: website
+# Ganesh Running Adventure Game: website
 
-Home, support, privacy and terms pages of the Android game Ganesha Running Game: Modak (Saikaizen Innovations).
+Home, support, privacy and terms pages of the Android game Ganesh Running Adventure Game (Saikaizen Innovations).
